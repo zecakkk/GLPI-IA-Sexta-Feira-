@@ -1,0 +1,1 @@
+# GLPI-IA-Sexta-Feira-
