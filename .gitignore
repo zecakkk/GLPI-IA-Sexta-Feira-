@@ -1,4 +1,26 @@
+# Variáveis de ambiente e segredos
 .env
+*.key
+*.pem
+
+# Ambientes virtuais Python
 venv/
+.venv/
+env/
+
+# Cache e arquivos temporários do Python
 __pycache__/
-*.log
+*.py[cod]
+*$py.class
+
+# Dados e datasets locais (não subir chamados reais)
+*.csv
+*.xlsx
+*.sqlite
+*.db
+dados_reais/
+
+# Sistema operacional e editor
+.DS_Store
+Thumbs.db
+.vscode/
